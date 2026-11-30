@@ -1,6 +1,6 @@
 ---
-titre_h1: "Comparatif des Meilleurs Postes inverter combinés avec découpeur plasma"
-titre_seo: "Meilleurs Postes inverter combinés avec découpeur plasma : Comparatif, Tests & Guide"
+titre_h1: "Comparatif : Postes inverter combinés avec découpeur plasma"
+titre_seo: "Comparatif Postes inverter combinés avec découpeur plasma : Comparatif, Tests & Guide"
 description_seo: "Découvrez notre comparatif complet et sélection pour Postes inverter combinés avec découpeur plasma. Analyse technique, critères clés et conseils d'experts pour bien choisir."
 faq:
   - q: "Quel compresseur d'air faut-il associer à un combiné inverter avec découpeur plasma ?"

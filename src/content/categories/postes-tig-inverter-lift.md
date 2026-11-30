@@ -1,6 +1,6 @@
 ---
-titre_h1: "Comparatif des Meilleurs Postes TIG inverter avec amorçage Lift"
-titre_seo: "Meilleurs Postes TIG Inverter avec Amorçage Lift : Comparatif, Tests & Guide"
+titre_h1: "Comparatif : Postes TIG inverter avec amorçage Lift"
+titre_seo: "Comparatif Postes TIG Inverter avec Amorçage Lift : Comparatif, Tests & Guide"
 description_seo: "Découvrez notre comparatif complet et sélection pour postes TIG inverter avec amorçage Lift. Analyse technique, critères clés et conseils d'experts pour bien choisir."
 faq:
   - q: "Quelle est la différence fondamentale entre l'amorçage TIG au gratté (Scratch) et le véritable amorçage Lift ?"

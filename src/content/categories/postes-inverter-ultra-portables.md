@@ -1,6 +1,6 @@
 ---
-titre_h1: "Comparatif des Meilleurs Postes à souder inverter compacts de chantier"
-titre_seo: "Meilleurs Postes à souder inverter compacts de chantier : Comparatif, Tests & Guide"
+titre_h1: "Comparatif : Postes à souder inverter compacts de chantier"
+titre_seo: "Comparatif Postes à souder inverter compacts de chantier : Comparatif, Tests & Guide"
 description_seo: "Découvrez notre comparatif complet et sélection pour Postes à souder inverter compacts de chantier. Analyse technique, critères clés et conseils d'experts pour bien choisir."
 faq:
   - q: "Pourquoi le facteur de marche doit-il impérativement être mesuré à une température ambiante de 40 °C ?"

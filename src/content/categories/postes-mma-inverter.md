@@ -1,6 +1,6 @@
 ---
-titre_h1: "Comparatif des Meilleurs Postes à souder MMA inverter"
-titre_seo: "Meilleurs Postes à souder MMA inverter : Comparatif, Tests & Guide"
+titre_h1: "Comparatif : Postes à souder MMA inverter"
+titre_seo: "Comparatif Postes à souder MMA inverter : Comparatif, Tests & Guide"
 description_seo: "Découvrez notre comparatif complet et sélection pour Postes à souder MMA inverter. Analyse technique, critères clés et conseils d'experts pour bien choisir."
 faq:
   - q: "Quelle est la différence fondamentale entre un poste MMA inverter et un poste à transformateur traditionnel ?"

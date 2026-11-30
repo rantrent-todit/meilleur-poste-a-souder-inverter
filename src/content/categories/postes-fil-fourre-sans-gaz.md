@@ -1,6 +1,6 @@
 ---
-titre_h1: "Comparatif des Meilleurs Postes à souder au fil fourré no gas"
-titre_seo: "Meilleurs Postes à souder au fil fourré no gas : Comparatif, Tests & Guide"
+titre_h1: "Comparatif : Postes à souder au fil fourré no gas"
+titre_seo: "Comparatif Postes à souder au fil fourré no gas : Comparatif, Tests & Guide"
 description_seo: "Découvrez notre comparatif complet et sélection pour Postes à souder au fil fourré no gas. Analyse technique, critères clés et conseils d'experts pour bien choisir."
 faq:
   - q: "Quelle est la polarité exacte requise pour souder au fil fourré sans gaz ?"

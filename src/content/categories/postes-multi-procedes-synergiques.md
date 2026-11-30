@@ -1,6 +1,6 @@
 ---
-titre_h1: "Comparatif des Meilleurs Postes de soudure multi-procédés"
-titre_seo: "Meilleurs Postes de soudure multi-procédés : Comparatif, Tests & Guide"
+titre_h1: "Comparatif : Postes de soudure multi-procédés"
+titre_seo: "Comparatif Postes de soudure multi-procédés : Comparatif, Tests & Guide"
 description_seo: "Découvrez notre comparatif complet et sélection pour Postes de soudure multi-procédés. Analyse technique, critères clés et conseils d'experts pour bien choisir."
 faq:
   - q: "Quelle est la différence entre le procédé TIG Lift d'un poste multi-procédés et un poste TIG dédié ?"

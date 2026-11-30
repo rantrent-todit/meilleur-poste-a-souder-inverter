@@ -1,6 +1,6 @@
 ---
-titre_h1: "Comparatif des Meilleurs Postes TIG inverter haute fréquence"
-titre_seo: "Meilleurs Postes TIG inverter haute fréquence : Comparatif, Tests & Guide"
+titre_h1: "Comparatif : Postes TIG inverter haute fréquence"
+titre_seo: "Comparatif Postes TIG inverter haute fréquence : Comparatif, Tests & Guide"
 description_seo: "Découvrez notre comparatif complet et sélection pour Postes TIG inverter haute fréquence. Analyse technique, critères clés et conseils d'experts pour bien choisir."
 faq:
   - q: "Quelle est la différence fondamentale entre l'amorçage HF et l'amorçage Lift TIG ?"

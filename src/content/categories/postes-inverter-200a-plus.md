@@ -1,6 +1,6 @@
 ---
-titre_h1: "Comparatif des Meilleurs Postes inverter puissants de 200A et plus"
-titre_seo: "Meilleurs Postes inverter puissants de 200A et plus : Comparatif, Tests & Guide"
+titre_h1: "Comparatif : Postes inverter puissants de 200A et plus"
+titre_seo: "Comparatif Postes inverter puissants de 200A et plus : Comparatif, Tests & Guide"
 description_seo: "Découvrez notre comparatif complet et sélection pour Postes inverter puissants de 200A et plus. Analyse technique, critères clés et conseils d'experts pour bien choisir."
 faq:
   - q: "Peut-on brancher un poste inverter de 200A et plus sur une prise domestique standard de 16A ?"

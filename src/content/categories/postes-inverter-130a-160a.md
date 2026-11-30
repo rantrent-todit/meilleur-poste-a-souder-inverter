@@ -1,6 +1,6 @@
 ---
-titre_h1: "Comparatif des Meilleurs Postes inverter de 130A à 160A pour le bricolage"
-titre_seo: "Meilleurs Postes inverter de 130A à 160A pour le bricolage : Comparatif, Tests & Guide"
+titre_h1: "Comparatif : Postes inverter de 130A à 160A pour le bricolage"
+titre_seo: "Comparatif Postes inverter de 130A à 160A pour le bricolage : Comparatif, Tests & Guide"
 description_seo: "Découvrez notre comparatif complet et sélection pour Postes inverter de 130A à 160A pour le bricolage. Analyse technique, critères clés et conseils d'experts pour bien choisir."
 faq:
   - q: "Quelle épaisseur d'acier peut-on souder avec un poste de 130A à 160A ?"
